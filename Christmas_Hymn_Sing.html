@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Hymn Sing</title>
+<style>
+  :root {
+    --bg: #faf8f5;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #5c5c5c;
+    --accent: #8b3a3a;
+    --accent-light: #f4e8e8;
+    --border: #e6e0d8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 1.5rem 1rem 3rem;
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 1.05rem;
+  }
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--accent);
+  }
+  header h1 {
+    margin: 0 0 0.4rem;
+    font-size: 2.4rem;
+    letter-spacing: -0.5px;
+    color: var(--accent);
+  }
+  header p {
+    margin: 0;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .hymn {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.6rem 1.4rem 1.4rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+  }
+  .hymn h2 {
+    margin: 0 0 1rem;
+    font-size: 1.55rem;
+    color: var(--accent);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.4rem;
+  }
+  .scripture {
+    background: var(--accent-light);
+    border-left: 4px solid var(--accent);
+    padding: 0.9rem 1rem;
+    margin: 0 0 1.3rem;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    border-radius: 0 6px 6px 0;
+  }
+  .scripture strong { color: var(--accent); }
+  .verses {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem 1.6rem;
+  }
+  .verse {
+    margin: 0;
+  }
+  .verse .num {
+    font-weight: bold;
+    color: var(--accent);
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+  }
+  .verse p {
+    margin: 0.15rem 0;
+    white-space: pre-line;
+  }
+  .refrain {
+    font-style: italic;
+    color: var(--muted);
+  }
+  @media (max-width: 640px) {
+    .verses { grid-template-columns: 1fr; }
+    body { font-size: 1rem; padding: 1rem 0.6rem 2rem; }
+    header h1 { font-size: 2rem; }
+  }
+  @media print {
+    body { background: white; padding: 0.5in; }
+    .hymn { break-inside: avoid; box-shadow: none; border: 1px solid #ccc; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Christmas Hymn Sing</h1>
+    <p>Scripture & Carols for Worship</p>
+  </header>
+
+  <!-- 1. Joy to the World -->
+  <section class="hymn">
+    <h2>1. Joy to the World</h2>
+    <div class="scripture">
+      <strong>Psalm 98:1–9</strong><br>
+      Oh sing to the Lord a new song, for he has done marvelous things! His right hand and his holy arm have worked salvation for him. The Lord has made known his salvation; he has revealed his righteousness in the sight of the nations. He has remembered his steadfast love and faithfulness to the house of Israel. All the ends of the earth have seen the salvation of our God.<br><br>
+      Make a joyful noise to the Lord, all the earth; break forth into joyous song and sing praises! Sing praises to the Lord with the lyre, with the lyre and the sound of melody! With trumpets and the sound of the horn make a joyful noise before the King, the Lord!<br><br>
+      Let the sea roar, and all that fills it; the world and those who dwell in it! Let the rivers clap their hands; let the hills sing for joy together before the Lord, for he comes to judge the earth. He will judge the world with righteousness, and the peoples with equity.
+    </div>
+    <div class="verses">
+      <div class="verse">
+        <div class="num">1</div>
+        <p>Joy to the world! the Lord is come;
+Let earth receive her King;
+Let every heart prepare him room,
+And heaven and nature sing,
+And heaven and nature sing,
+And heaven, and heaven, and nature sing.</p>
+      </div>
+      <div class="verse">
+        <div class="num">3</div>
+        <p>No more let sins and sorrows grow,
+Nor thorns infest the ground;
+He comes to make his blessings flow
+Far as the curse is found,
+Far as the curse is found,
+Far as, far as the curse is found.</p>
+      </div>
+      <div class="verse">
+        <div class="num">2</div>
+        <p>Joy to the earth! the Savior reigns;
+Let men their songs employ;
+While fields and floods, rocks, hills, and plains
+Repeat the sounding joy,
+Repeat the sounding joy,
+Repeat, repeat the sounding joy.</p>
+      </div>
+      <div class="verse">
+        <div class="num">4</div>
+        <p>He rules the world with truth and grace,
+And makes the nations prove
+The glories of his righteousness,
+And wonders of his love,
+And wonders of his love,
+And wonders, wonders of his love.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. O Come, All Ye Faithful -->
+  <section class="hymn">
+    <h2>2. O Come, All Ye Faithful</h2>
+    <div class="scripture">
+      <strong>Psalm 95:1–7</strong><br>
+      Oh come, let us sing to the Lord; let us make a joyful noise to the rock of our salvation! Let us come into his presence with thanksgiving; let us make a joyful noise to him with songs of praise! For the Lord is a great God, and a great King above all gods. In his hand are the depths of the earth; the heights of the mountains are his also. The sea is his, for he made it, and his hands formed the dry land. Oh come, let us worship and bow down; let us kneel before the Lord, our Maker! For he is our God, and we are the people of his pasture, and the sheep of his hand.
+    </div>
+    <div class="scripture">
+      <strong>Matthew 2:1–2, 9–11</strong><br>
+      Now after Jesus was born in Bethlehem of Judea in the days of Herod the king, behold, wise men from the east came to Jerusalem, saying, “Where is he who has been born king of the Jews? For we saw his star when it rose and have come to worship him.”<br><br>
+      After listening to the king, they went on their way. And behold, the star that they had seen when it rose went before them until it came to rest over the place where the child was. When they saw the star, they rejoiced exceedingly with great joy. And going into the house, they saw the child with Mary his mother, and they fell down and worshiped him. Then, opening their treasures, they offered him gifts, gold and frankincense and myrrh.
+    </div>
+    <div class="verses">
+      <div class="verse">
+        <div class="num">1</div>
+        <p>O come, all ye faithful,
+Joyful and triumphant,
+O come ye, O come ye to Bethlehem;
+Come and behold Him,
+Born the King of angels;
+<span class="refrain">Refrain: O come, let us adore Him,
+O come, let us adore Him,
+O come, let us adore Him, Christ the Lord.</span></p>
+      </div>
+      <div class="verse">
+        <div class="num">3</div>
+        <p>Sing, choirs of angels,
+Sing in exultation,
+Sing, all ye citizens of heav’n above;
+Glory to God, all glory in the highest;
+<span class="refrain">Refrain</span></p>
+      </div>
+      <div class="verse">
+        <div class="num">2</div>
+        <p>God of God, Light of Light,
+Lo, He abhors not the Virgin’s womb;
+Very God, begotten, not created;
+<span class="refrain">Refrain</span></p>
+      </div>
+      <div class="verse">
+        <div class="num">4</div>
+        <p>Yea, Lord, we greet Thee,
+Born this happy morning,
+Jesus, to Thee be all glory giv’n;
+Word of the Father, now in flesh appearing;
+<span class="refrain">Refrain</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Hark! The Herald Angels Sing -->
+  <section class="hymn">
+    <h2>3. Hark! The Herald Angels Sing</h2>
+    <div class="scripture">
+      <strong>Hebrews 1:1–6</strong><br>
+      Long ago, at many times and in many ways, God spoke to our fathers by the prophets, but in these last days he has spoken to us by his Son, whom he appointed the heir of all things, through whom also he created the world. He is the radiance of the glory of God and the exact imprint of his nature, and he upholds the universe by the word of his power. After making purification for sins, he sat down at the right hand of the Majesty on high, having become as much superior to angels as the name he has inherited is more excellent than theirs. For to which of the angels did God ever say, “You are my Son, today I have begotten you”? Or again, “I will be to him a father, and he shall be to me a son”? And again, when he brings the firstborn into the world, he says, “Let all God's angels worship him.”
+    </div>
+    <div class="verses">
+      <div class="verse">
+        <div class="num">1</div>
+        <p>Hark! the herald angels sing,
+“Glory to the newborn King!
+Peace on earth, and mercy mild,
+God and sinners reconciled.”
+Joyful, all ye nations, rise,
+Join the triumph of the skies;
+With th’angelic host proclaim,
+“Christ is born in Bethlehem.”
+Hark! the herald angels sing,
+“Glory to the newborn King!”</p>
+      </div>
+      <div class="verse">
+        <div class="num">3</div>
+        <p>Hail the heav’n-born Prince of Peace!
+Hail the Son of Righteousness!
+Light and life to all He brings,
+Ris’n with healing in His wings.
+Mild He lays His glory by,
+Born that man no more may die,
+Born to raise the sons of earth,
+Born to give them second birth.
+Hark! the herald angels sing,
+“Glory to the newborn King!”</p>
+      </div>
+      <div class="verse">
+        <div class="num">2</div>
+        <p>Christ, by highest heav’n adored,
+Christ, the everlasting Lord!
+Late in time behold Him come,
+Offspring of the Virgin’s womb.
+Veiled in flesh the Godhead see;
+Hail th’incarnate Deity,
+Pleased as man with man to dwell,
+Jesus, our Emmanuel.
+Hark! the herald angels sing,
+“Glory to the newborn King!”</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Away in a Manger -->
+  <section class="hymn">
+    <h2>4. Away in a Manger</h2>
+    <div class="scripture">
+      <strong>Micah 5:2</strong><br>
+      But you, O Bethlehem Ephrathah, who are too little to be among the clans of Judah, from you shall come forth for me one who is to be ruler in Israel, whose coming forth is from of old, from ancient days.
+    </div>
+    <div class="scripture">
+      <strong>Isaiah 7:14</strong><br>
+      Therefore the Lord himself will give you a sign. Behold, the virgin shall conceive and bear a son, and shall call his name Immanuel.
+    </div>
+    <div class="scripture">
+      <strong>Matthew 1:18–23</strong><br>
+      Now the birth of Jesus Christ took place in this way. When his mother Mary had been betrothed to Joseph, before they came together she was found to be with child from the Holy Spirit. And her husband Joseph, being a just man and unwilling to put her to shame, resolved to divorce her quietly. But as he considered these things, behold, an angel of the Lord appeared to him in a dream, saying, “Joseph, son of David, do not fear to take Mary as your wife, for that which is conceived in her is from the Holy Spirit. She will bear a son, and you shall call his name Jesus, for he will save his people from their sins.” All this took place to fulfill what the Lord had spoken by the prophet: “Behold, the virgin shall conceive and bear a son, and they shall call his name Immanuel” (which means, God with us).
+    </div>
+    <div class="verses">
+      <div class="verse">
+        <div class="num">1</div>
+        <p>Away in a manger, no crib for a bed,
+The little Lord Jesus laid down His sweet head.
+The stars in the bright sky looked down where He lay,
+The little Lord Jesus, asleep on the hay.</p>
+      </div>
+      <div class="verse">
+        <div class="num">3</div>
+        <p>Be near me, Lord Jesus; I ask Thee to stay
+Close by me forever, and love me, I pray.
+Bless all the dear children in Thy tender care,
+And fit us for heaven to live with Thee there.</p>
+      </div>
+      <div class="verse">
+        <div class="num">2</div>
+        <p>The cattle are lowing, the baby awakes,
+But little Lord Jesus, no crying He makes.
+I love Thee, Lord Jesus! Look down from the sky,
+And stay by my side until morning is nigh.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Silent Night -->
+  <section class="hymn">
+    <h2>5. Silent Night</h2>
+    <div class="scripture">
+      <strong>Isaiah 9:2, 6–7</strong><br>
+      The people who walked in darkness have seen a great light; those who dwelt in a land of deep darkness, on them has light shone…. For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace. Of the increase of his government and of peace there will be no end, on the throne of David and over his kingdom, to establish it and to uphold it with justice and with righteousness from this time forth and forevermore. The zeal of the Lord of hosts will do this.
+    </div>
+    <div class="scripture">
+      <strong>John 1:1–5, 9–14</strong><br>
+      In the beginning was the Word, and the Word was with God, and the Word was God. He was in the beginning with God. All things were made through him, and without him was not any thing made that was made. In him was life, and the life was the light of men. The light shines in the darkness, and the darkness has not overcome it…. The true light, which gives light to everyone, was coming into the world. He was in the world, and the world was made through him, yet the world did not know him. He came to his own, and his own people did not receive him. But to all who did receive him, who believed in his name, he gave the right to become children of God, who were born, not of blood nor of the will of the flesh nor of the will of man, but of God. And the Word became flesh and dwelt among us, and we have seen his glory, glory as of the only Son from the Father, full of grace and truth.
+    </div>
+    <div class="verses">
+      <div class="verse">
+        <div class="num">1</div>
+        <p>Silent night, holy night!
+All is calm, all is bright
+Round yon virgin mother and child.
+Holy Infant, so tender and mild,
+Sleep in heavenly peace,
+Sleep in heavenly peace.</p>
+      </div>
+      <div class="verse">
+        <div class="num">3</div>
+        <p>Silent night, holy night!
+Son of God, love’s pure light
+Radiant beams from Thy holy face
+With the dawn of redeeming grace,
+Jesus, Lord, at Thy birth,
+Jesus, Lord, at Thy birth.</p>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>
